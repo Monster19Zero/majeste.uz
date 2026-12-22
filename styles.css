@@ -1268,6 +1268,126 @@ html[lang="en"] .team-en {
 .swatch:hover {
   transform: scale(1.12);
 }
+
+/* Matte acrylic and glass finishes */
+.brand-cell,
+.brand-tile,
+.car-card,
+.team-card,
+.showroom-card {
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.brand-cell {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .015)),
+    #142119;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .09),
+    inset 0 -1px 0 rgba(255, 255, 255, .025);
+}
+
+.brand-tile {
+  overflow: hidden;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .01)),
+    #1b241f;
+  border: 1px solid rgba(230, 218, 190, .11);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .10),
+    inset 0 -18px 28px rgba(0, 0, 0, .18);
+  transition: transform .25s, background .25s, border-color .25s, box-shadow .25s;
+}
+
+.brand-tile:before {
+  content: "";
+  display: block;
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 18%, rgba(255, 255, 255, .12) 43%, transparent 62%);
+  transform: translateX(-115%);
+  transition: transform .55s ease;
+  pointer-events: none;
+}
+
+.brand-tile:hover:before,
+.brand-tile.selected:before {
+  display: block;
+  transform: translateX(115%);
+}
+
+.brand-tile:hover,
+.brand-tile.selected {
+  border-color: rgba(215, 192, 143, .42);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, .09), rgba(255, 255, 255, .025)),
+    #20342b;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .16),
+    0 10px 28px rgba(0, 0, 0, .22);
+}
+
+.car-card,
+.team-card,
+.showroom-card {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, .008)),
+    #202823;
+  border: 1px solid rgba(214, 205, 178, .16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .06),
+    0 10px 30px rgba(5, 12, 8, .12);
+}
+
+.car-photo,
+.team-card img,
+.showroom-card img {
+  border: 1px solid rgba(255, 255, 255, .10);
+  background: rgba(255, 255, 255, .035);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .12),
+    inset 0 0 24px rgba(255, 255, 255, .025);
+}
+
+.car-photo {
+  overflow: hidden;
+  border-width: 0 0 1px;
+}
+
+.car-photo:after,
+.team-card:before,
+.showroom-card:before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  background: linear-gradient(125deg, rgba(255, 255, 255, .11), transparent 30%, transparent 72%, rgba(255, 255, 255, .025));
+  pointer-events: none;
+}
+
+.car-photo:after {
+  inset: 0;
+}
+
+.team-card,
+.showroom-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.team-card img,
+.showroom-card img {
+  filter: saturate(.86) contrast(.98);
+  transition: transform .45s, filter .35s;
+}
+
+.team-card:hover img,
+.showroom-card:hover img {
+  filter: saturate(.96) contrast(1.02);
+  transform: scale(1.025);
+}
 .swatch:focus-visible {
   outline: 2px solid #f0eadc;
   outline-offset: 3px;
