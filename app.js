@@ -19,7 +19,7 @@ const COPY = {
   "search.filters":"РАСШИРЕННЫЙ ПОИСК","search.clear":"Сбросить всё ↺","search.query":"Поиск автомобиля","search.queryPlaceholder":"Марка, модель или комплектация","search.brand":"Бренд","search.allBrands":"Все бренды","search.body":"Тип кузова","search.anyBody":"Любой тип","search.engine":"Тип двигателя","search.anyEngine":"Любой двигатель","search.transmission":"Коробка передач","search.anyTransmission":"Любая","search.price":"Цена, USD","search.from":"От","search.to":"До","search.year":"Год выпуска","search.anyYear":"Любой год","search.year2025":"2025 и новее","search.year2023":"2023 и новее","search.year2020":"2020 и новее","search.mileage":"Пробег, км","search.drive":"Привод","search.anyDrive":"Любой","search.demoNote":"Каталог демонстрационный: наличие, пробег и цены не являются подтверждёнными предложениями.","search.resultsLabel":"В КАТАЛОГЕ","search.sortRecommended":"Рекомендуемые","search.sortCheap":"Сначала дешевле","search.sortExpensive":"Сначала дороже","search.sortNew":"Сначала новее","search.typeAll":"Все","search.typeSUV":"Внедорожники","search.typeSedan":"Седаны","search.typeCoupe":"Купе","search.typeSport":"Спорткары","search.typePickup":"Пикапы","search.typeCommercial":"Коммерческие","search.emptyTitle":"Автомобили не найдены","search.emptyText":"Измените параметры поиска и попробуйте ещё раз.","search.loadMore":"Показать ещё автомобили","search.carCount":"автомобилей","search.details":"Подробнее",
   "body.suv":"SUV / Внедорожник","body.sedan":"Седан","body.coupe":"Купе","body.sport":"Спорткар","body.pickup":"Пикап","body.convertible":"Кабриолет","body.minivan":"Минивэн","body.van":"Фургон","body.truck":"Грузовик","body.wagon":"Универсал",
   "engine.petrol":"Бензин","engine.diesel":"Дизель","engine.hybrid":"Гибрид","engine.electric":"Электро","transmission.auto":"Автомат","transmission.manual":"Механика","transmission.word":"коробка","drive.awd":"Полный","drive.rwd":"Задний","drive.fwd":"Передний","drive.word":"привод",
-  "brands.title":"Легендарные <em>имена.</em>","brands.description":"Выберите марку, чтобы посмотреть её модели и открыть подходящие предложения коллекции.","brands.search":"Найти бренд...","brands.total":"30 МАРОК","brands.offers":"20 ПРЕДЛОЖЕНИЙ",
+  "brands.title":"Легендарные <em>имена.</em>","brands.description":"Выберите марку, чтобы посмотреть её модели и открыть подходящие предложения коллекции.","brands.search":"Найти бренд...","brands.total":"30 МАРОК","brands.offers":"ПРЕДЛОЖЕНИЙ",
   "concierge.eyebrow":"MAJESTÉ CONCIERGE","concierge.title":"Ваш автомобиль.<br><em>Ваши правила.</em>","concierge.description":"Персональный консультант уточнит ваши пожелания, сравнит доступные варианты и поможет подобрать комплектацию под ваш образ жизни.","concierge.point1":"Подбор по бюджету, марке и типу автомобиля","concierge.point2":"Сравнение комплектаций и консультация по характеристикам","concierge.point3":"Связь с командой до и после выбора автомобиля","concierge.cta":"Обсудить подбор","selection.name":"Ваше имя","selection.namePlaceholder":"Как к вам обращаться?","selection.vehicle":"Какой автомобиль ищете?","selection.vehiclePlaceholder":"Марка и модель","selection.budget":"Бюджет, USD","selection.budgetPlaceholder":"Например, 80000","selection.contact":"Телефон или мессенджер","selection.contactPlaceholder":"+998 или @username","selection.submit":"Отправить запрос","selection.note":"Откроется ваше почтовое приложение; заявка не сохраняется на сайте.",
   "testDrive.eyebrow":"BEHIND THE WHEEL","testDrive.title":"Почувствуйте<br><em>свой следующий автомобиль.</em>","testDrive.description":"Выберите марку, модель и удобное время. Команда MAJESTÉ свяжется с вами, чтобы подтвердить доступность автомобиля и согласовать детали тест-драйва.","testDrive.step1":"Выберите интересующий автомобиль","testDrive.step2":"Укажите удобную дату и время","testDrive.step3":"Получите подтверждение от команды","testDrive.formEyebrow":"YOUR DRIVE STARTS HERE","testDrive.formTitle":"Запросить тест-драйв","testDrive.brand":"Марка","testDrive.chooseBrand":"Выберите марку","testDrive.model":"Модель","testDrive.chooseModel":"Сначала выберите марку","testDrive.date":"Желаемая дата","testDrive.time":"Время","testDrive.chooseTime":"Выберите время","testDrive.name":"Ваше имя","testDrive.namePlaceholder":"Имя и фамилия","testDrive.contact":"Телефон или мессенджер","testDrive.contactPlaceholder":"+998 или @username","testDrive.submit":"Запросить время","testDrive.note":"Это предварительный запрос, а не подтверждённая запись. Заявка откроется в почтовом приложении.",
   "team.eyebrow":"THE PEOPLE BEHIND MAJESTÉ","team.title":"Люди, которым<br><em>можно доверять.</em>","team.description":"Консультанты, инженеры и специалисты сервиса объединены общей целью — сделать выбор автомобиля внимательным, понятным и комфортным.","team.director":"ОСНОВАТЕЛЬ И ДИРЕКТОР","team.mark.bio":"Основатель концепции MAJESTÉ. Формирует стандарты сервиса и следит за тем, чтобы каждая консультация была внимательной и соответствовала уровню бренда.","team.mark.specialty":"Стратегия и клиентский опыт","team.mark.alt":"Портрет основателя и директора MAJESTÉ (иллюстрация)","team.advisor.role":"ПЕРСОНАЛЬНЫЙ КОНСУЛЬТАНТ","team.advisor.bio":"Помогает сформулировать требования к автомобилю, сравнивает подходящие модели и сопровождает клиента на каждом этапе подбора.","team.advisor.specialty":"Индивидуальный подбор","team.advisor.alt":"Иллюстративный портрет персонального консультанта",  "team.engineer.role":"АВТОМОБИЛЬНЫЙ ИНЖЕНЕР","team.engineer.bio":"Разбирается в технических характеристиках, силовых установках и оснащении, чтобы объяснить сложные детали простым языком.","team.engineer.specialty":"Техника и комплектации","team.engineer.alt":"Иллюстративное фото инженера-девушки","team.mechanic.role":"МАСТЕР СЕРВИСА","team.mechanic.bio":"Проводит первичную техническую оценку и помогает понять, на что обратить внимание при осмотре автомобиля.","team.mechanic.specialty":"Диагностика и осмотр","team.mechanic.alt":"Иллюстративное фото автомеханика","team.manager.role":"МЕНЕДЖЕР ПО РАБОТЕ С КЛИЕНТАМИ","team.manager.bio":"Координирует консультации, помогает уточнить наличие и организует удобную связь с нужным специалистом.","team.manager.specialty":"Клиентский сервис","team.manager.alt":"Иллюстративный портрет менеджера по работе с клиентами",  "team.office.role":"ОФИС-МЕНЕДЖЕР","team.office.bio":"Организует работу офиса и помогает подготовить встречу, документы и необходимые материалы к консультации.","team.office.specialty":"Координация офиса","team.office.alt":"Иллюстративный портрет офис-менеджера","team.salesDirector.role":"ГЛАВНЫЙ МЕНЕДЖЕР ПО ПРОДАЖАМ","team.salesDirector.bio":"Продал более 100 автомобилей за год и помогает клиентам выбрать автомобиль под бюджет, стиль жизни и долгосрочные планы.","team.salesDirector.specialty":"Продажи и премиальный сервис · 100+ автомобилей за год","team.salesDirector.alt":"Каримов Абдулазиз — главный менеджер продаж","team.disclaimer":"Имена и фотографии команды демонстрационные и не подтверждают наличие реальных сотрудников автосалона.",
@@ -37,7 +37,7 @@ const COPY = {
   "search.filters":"ADVANCED SEARCH","search.clear":"Clear all ↺","search.query":"Search vehicles","search.queryPlaceholder":"Make, model or trim","search.brand":"Make","search.allBrands":"All makes","search.body":"Body style","search.anyBody":"Any body style","search.engine":"Engine","search.anyEngine":"Any engine","search.transmission":"Transmission","search.anyTransmission":"Any","search.price":"Price, USD","search.from":"Min","search.to":"Max","search.year":"Model year","search.anyYear":"Any year","search.year2025":"2025 and newer","search.year2023":"2023 and newer","search.year2020":"2020 and newer","search.mileage":"Mileage, km","search.drive":"Drivetrain","search.anyDrive":"Any","search.demoNote":"Demonstration catalog: availability, mileage and prices are not verified listings.","search.resultsLabel":"IN THE COLLECTION","search.sortRecommended":"Recommended","search.sortCheap":"Price: low to high","search.sortExpensive":"Price: high to low","search.sortNew":"Newest first","search.typeAll":"All","search.typeSUV":"SUVs","search.typeSedan":"Sedans","search.typeCoupe":"Coupes","search.typeSport":"Sports cars","search.typePickup":"Pickups","search.typeCommercial":"Commercial","search.emptyTitle":"No vehicles found","search.emptyText":"Adjust your search filters and try again.","search.loadMore":"Show more vehicles","search.carCount":"cars","search.details":"Details",
   "body.suv":"SUV / Off-road","body.sedan":"Sedan","body.coupe":"Coupe","body.sport":"Sports car","body.pickup":"Pickup","body.convertible":"Convertible","body.minivan":"Minivan","body.van":"Van","body.truck":"Truck","body.wagon":"Wagon",
   "engine.petrol":"Petrol","engine.diesel":"Diesel","engine.hybrid":"Hybrid","engine.electric":"Electric","transmission.auto":"Automatic","transmission.manual":"Manual","transmission.word":"transmission","drive.awd":"All-wheel","drive.rwd":"Rear-wheel","drive.fwd":"Front-wheel","drive.word":"drive",
-  "brands.title":"Legendary <em>names.</em>","brands.description":"Choose a make to explore its models and discover matching collection listings.","brands.search":"Find a make...","brands.total":"30 MAKES","brands.offers":"20 LISTINGS",
+  "brands.title":"Legendary <em>names.</em>","brands.description":"Choose a make to explore its models and discover matching collection listings.","brands.search":"Find a make...","brands.total":"30 MAKES","brands.offers":"LISTINGS",
   "concierge.eyebrow":"MAJESTÉ CONCIERGE","concierge.title":"Your car.<br><em>Your terms.</em>","concierge.description":"A personal advisor will learn what matters to you, compare available options and help find a configuration that fits your lifestyle.","concierge.point1":"Selection by budget, make and vehicle type","concierge.point2":"Configuration comparisons and specification guidance","concierge.point3":"Support from our team throughout your selection","concierge.cta":"Discuss your selection","selection.name":"Your name","selection.namePlaceholder":"How should we address you?","selection.vehicle":"What vehicle are you looking for?","selection.vehiclePlaceholder":"Make and model","selection.budget":"Budget, USD","selection.budgetPlaceholder":"For example, 80000","selection.contact":"Phone or messenger","selection.contactPlaceholder":"+998 or @username","selection.submit":"Send a request","selection.note":"Your email app will open; the form does not store your information on this site.",
   "testDrive.eyebrow":"BEHIND THE WHEEL","testDrive.title":"Meet<br><em>your next car.</em>","testDrive.description":"Choose a make, model and preferred time. The MAJESTÉ team will contact you to check vehicle availability and confirm your test-drive details.","testDrive.step1":"Choose a vehicle that interests you","testDrive.step2":"Select a convenient date and time","testDrive.step3":"Get confirmation from our team","testDrive.formEyebrow":"YOUR DRIVE STARTS HERE","testDrive.formTitle":"Request a test drive","testDrive.brand":"Make","testDrive.chooseBrand":"Choose a make","testDrive.model":"Model","testDrive.chooseModel":"Choose a make first","testDrive.date":"Preferred date","testDrive.time":"Time","testDrive.chooseTime":"Choose a time","testDrive.name":"Your name","testDrive.namePlaceholder":"First and last name","testDrive.contact":"Phone or messenger","testDrive.contactPlaceholder":"+998 or @username","testDrive.submit":"Request a time","testDrive.note":"This is a request, not a confirmed booking. Your email app will open to send it.",
   "team.eyebrow":"THE PEOPLE BEHIND MAJESTÉ","team.title":"People you can<br><em>count on.</em>","team.description":"Our advisors, engineers and service specialists share one goal: to make choosing a car thoughtful, clear and comfortable.","team.director":"FOUNDER & MANAGING DIRECTOR","team.mark.bio":"Founder of the MAJESTÉ concept. He sets service standards and ensures every consultation reflects the care and quality behind the brand.","team.mark.specialty":"Strategy & client experience","team.mark.alt":"Illustrative portrait of the MAJESTÉ founder and director","team.advisor.role":"PERSONAL AUTOMOTIVE ADVISOR","team.advisor.bio":"Helps define your requirements, compare suitable models and guides you through every step of the selection process.","team.advisor.specialty":"Personal vehicle selection","team.advisor.alt":"Illustrative portrait of a personal advisor",  "team.engineer.role":"AUTOMOTIVE ENGINEER","team.engineer.bio":"Understands vehicle specifications, powertrains and equipment, and explains technical details in clear, practical terms.","team.engineer.specialty":"Engineering & specifications","team.engineer.alt":"Illustrative photo of a female automotive engineer","team.mechanic.role":"MASTER TECHNICIAN","team.mechanic.bio":"Provides an initial technical assessment and helps you understand what to look for during a vehicle inspection.","team.mechanic.specialty":"Diagnostics & inspection","team.mechanic.alt":"Illustrative photo of an automotive mechanic","team.manager.role":"CLIENT RELATIONS MANAGER","team.manager.bio":"Coordinates consultations, helps confirm availability and connects you with the right specialist.","team.manager.specialty":"Client services","team.manager.alt":"Illustrative portrait of a client relations manager",  "team.office.role":"OFFICE MANAGER","team.office.bio":"Keeps the office running smoothly and helps prepare appointments, documents and materials for your consultation.","team.office.specialty":"Office coordination","team.office.alt":"Illustrative portrait of an office manager","team.salesDirector.role":"HEAD OF SALES","team.salesDirector.bio":"Sold more than 100 vehicles in one year and helps clients choose a car around their budget, lifestyle and long-term plans.","team.salesDirector.specialty":"Sales and premium service · 100+ vehicles in one year","team.salesDirector.alt":"Abdulaziz Karimov, Head of Sales","team.disclaimer":"Team names and portraits are illustrative demo content and do not confirm actual dealership employees.",
@@ -84,6 +84,12 @@ function findCarPhoto(query,variant=0){
 function loadCarPhoto(image){
  if(!image.isConnected||image.dataset.photoStarted)return;
  image.dataset.photoStarted="true";
+ const car=image.dataset.carId&&cars.find(item=>item.id===Number(image.dataset.carId));
+ if(car&&car.localImage){
+  image.src=car.localImage;
+  image.closest(".car-photo")?.classList.add("has-photo");
+  return;
+ }
  const query=decodeURIComponent(image.dataset.photoQuery);
  const fallbackQuery=image.dataset.photoFallback?decodeURIComponent(image.dataset.photoFallback):"";
  const variant=Number(image.dataset.photoVariant)||0;
@@ -91,7 +97,6 @@ function loadCarPhoto(image){
   if(!photo||!image.isConnected)return;
   image.src=photo.url;
   image.closest(".car-photo")?.classList.add("has-photo");
-  const car=image.dataset.carId&&cars.find(item=>item.id===Number(image.dataset.carId));
   if(car)car.image=photo.url;
   const credit=image.closest(".car-photo, .brand-cell, .team-card")?.querySelector(".photo-credit");
   if(credit){credit.href=photo.source;credit.textContent=`© ${photo.artist||"Wikimedia Commons"}${photo.license?" · "+photo.license:""}`;credit.hidden=false}
@@ -109,6 +114,43 @@ const bodyTypes = ["SUV / Внедорожник","Седан","Купе","Сп�
 const engines = ["Бензин","Дизель","Гибрид","Электро"];
 const drives = ["Полный","Задний","Передний"];
 const basePrice = {"Aston Martin":150000,"Audi":48000,"BMW":52000,"Bentley":220000,"Bugatti":2500000,"Brabus":250000,"Cadillac":65000,"Chevrolet":42000,"Dodge":55000,"Ferrari":280000,"Ford":39000,"Genesis":52000,"GMC":65000,"Honda":28000,"Hyundai":26000,"Jeep":45000,"McLaren":280000,"Land Rover":85000,"Lexus":65000,"Maserati":95000,"Mercedes-Benz":68000,"Nissan":32000,"Porsche":105000,"RAM":62000,"Rolls-Royce":350000,"Tesla":48000,"Toyota":35000,"Volkswagen":29000,"Volvo":47000,"Zeekr":39000};
+const localCarPhotos={
+ "Ford:Mustang Roush":"assets/car-ford-mustang-roush.jpg",
+ "BMW:3 Series":"assets/car-bmw-3-series.jpg",
+ "BMW:M1":"assets/car-bmw-m1.jpg",
+ "Ford:GT":"assets/car-ford-gt.jpg",
+ "Audi:Q5":"assets/car-audi-q5.jpg",
+ "McLaren:MP4-12C":"assets/car-mclaren-mp4-12c.jpg",
+ "Chevrolet:Nexia":["assets/car-chevrolet-nexia.jpg","assets/car-chevrolet-nexia-white.png"],
+ "Chevrolet:Spark":["assets/car-chevrolet-spark-red.webp","assets/car-chevrolet-spark-white.webp"],
+ "Chevrolet:Cobalt":["assets/car-chevrolet-cobalt-white.webp","assets/car-chevrolet-cobalt-black-1.webp","assets/car-chevrolet-cobalt-black-2.webp","assets/car-chevrolet-cobalt-black-3.webp","assets/car-chevrolet-cobalt-showroom.webp"],
+ "Chevrolet:Tracker":["assets/car-chevrolet-tracker-gallery.webp","assets/car-chevrolet-tracker-2.webp"],
+ "Chevrolet:Trax":"assets/car-chevrolet-trax.jpg",
+ "Chevrolet:Equinox":["assets/car-chevrolet-equinox.jpg","assets/car-chevrolet-equinox-2.webp","assets/car-chevrolet-equinox-showroom.png","assets/car-chevrolet-equinox-cutout.png","assets/car-chevrolet-equinox-dealer.webp"],
+ "Chevrolet:Malibu":["assets/car-chevrolet-malibu-red.jpg","assets/car-chevrolet-malibu-white-1.webp","assets/car-chevrolet-malibu-2.webp"],
+ "Chevrolet:Damas":["assets/car-chevrolet-damas-market.webp","assets/car-chevrolet-damas-showroom.webp","assets/car-chevrolet-damas-cutout.png"],
+ "Chevrolet:Lacetti":["assets/car-chevrolet-lacetti-1.webp","assets/car-chevrolet-lacetti-front.webp","assets/car-chevrolet-lacetti-2.webp"],
+ "Chevrolet:Matiz":"assets/car-chevrolet-matiz.webp",
+ "Chevrolet:Onix":"assets/car-chevrolet-onix.webp",
+ "Chevrolet:Labo":"assets/car-chevrolet-labo.webp",
+ "Chevrolet:N400 Max":"assets/car-chevrolet-n400-max.png",
+ "Chevrolet:Captiva":"assets/car-chevrolet-captiva.jpg",
+ "Chevrolet:Traverse":["assets/car-chevrolet-traverse.jpg","assets/car-chevrolet-traverse-cutout.png"],
+ "Chevrolet:Suburban":["assets/car-chevrolet-suburban.jpg","assets/car-chevrolet-suburban-white.png"],
+ "Chevrolet:Tahoe":"assets/car-chevrolet-tahoe-black.png"
+};
+function getLocalCarPhoto(brand,model,variant){
+ const photos=localCarPhotos[`${brand}:${model}`];
+ return Array.isArray(photos)?photos[variant%photos.length]:photos||"";
+}
+function getBodyType(family){
+ const model=family.toLowerCase();
+ return model.includes("truck")||model.includes("transit")||model.includes("sprinter")||model.includes("promaster")||model.includes("damas")||model.includes("n400")? "Фургон":
+  model.includes("raptor")||model.includes("tundra")||model.includes("tacoma")||model.includes("hilux")||model.includes("navara")||model.includes("1500")||model.includes("2500")||model.includes("3500")||model.includes("silverado")||model.includes("sierra")||model.includes("amarok")||model.includes("labo")? "Пикап":
+  model.includes("gt")||model.includes("carrera")||model.includes("chiron")||model.includes("revuelto")||model.includes("huracán")||model.includes("mc20")||model.includes("sf90")||model.includes("mustang")||model.includes("corvette")||model.includes("gtr")||model.includes("roadster")? "Спорткар":
+  model.includes("cabrio")||model.includes("dawn")? "Кабриолет":
+  model.includes("phantom")||model.includes("ghost")||model.includes("sedan")||model.includes("series")||model.includes("class")||model.includes("camry")||model.includes("sonata")||model.includes("accord")||model.includes("es ")||model.includes("ls ")||model.includes("g90")||model.includes("g80")? "Седан":"SUV / Внедорожник";
+}
 const cars=[];
 let id=1;
 const imageVariants=new Map();
@@ -116,11 +158,7 @@ brandInfo.forEach((brand,bi)=>{
   for(let i=0;i<20;i++){
     const family=brand.models[i%brand.models.length];
     const trim=variants[i%variants.length];
-    const body=family.toLowerCase().includes("truck")||family.toLowerCase().includes("transit")||family.toLowerCase().includes("sprinter")||family.toLowerCase().includes("promaster")? "Фургон":
-      family.toLowerCase().includes("raptor")||family.toLowerCase().includes("tundra")||family.toLowerCase().includes("tacoma")||family.toLowerCase().includes("hilux")||family.toLowerCase().includes("navara")||family.toLowerCase().includes("1500")||family.toLowerCase().includes("2500")||family.toLowerCase().includes("3500")||family.toLowerCase().includes("silverado")||family.toLowerCase().includes("sierra")||family.toLowerCase().includes("amarok")? "Пикап":
-      family.toLowerCase().includes("gt")||family.toLowerCase().includes("carrera")||family.toLowerCase().includes("chiron")||family.toLowerCase().includes("revuelto")||family.toLowerCase().includes("huracán")||family.toLowerCase().includes("mc20")||family.toLowerCase().includes("sf90")||family.toLowerCase().includes("mustang")||family.toLowerCase().includes("corvette")||family.toLowerCase().includes("gtr")||family.toLowerCase().includes("roadster")? "Спорткар":
-      family.toLowerCase().includes("cabrio")||family.toLowerCase().includes("dawn")? "Кабриолет":
-      family.toLowerCase().includes("phantom")||family.toLowerCase().includes("ghost")||family.toLowerCase().includes("sedan")||family.toLowerCase().includes("series")||family.toLowerCase().includes("class")||family.toLowerCase().includes("camry")||family.toLowerCase().includes("sonata")||family.toLowerCase().includes("accord")||family.toLowerCase().includes("es ")||family.toLowerCase().includes("ls ")||family.toLowerCase().includes("g90")||family.toLowerCase().includes("g80")? "Седан":"SUV / Внедорожник";
+    const body=getBodyType(family);
     const engine=engines[(bi+i)%engines.length];
     const year=2021+(i%5);
     const price=Math.round((basePrice[brand.name]*(0.82+(i%8)*0.075)+((i*bi)%11)*1350)/500)*500;
@@ -129,9 +167,64 @@ brandInfo.forEach((brand,bi)=>{
     imageVariants.set(imageKey,imageVariant+1);
     const mileage=Math.max(0,(i*bi*1700+i*920)%85000);
     const transmission=engine==="Электро"||engine==="Гибрид"||i%4!==0?"Автомат":"Механика";
-    cars.push({id:carId,brand:brand.name,model:family,trim,year,body,engine,transmission,drive:drives[(bi+i)%3],price,imageVariant,image:"",mileage,description:`${family} ${trim} — предложение из коллекции MAJESTÉ. Комплектация, история автомобиля, фактический пробег и доступность уточняются у менеджера.`});
+    const localImage=getLocalCarPhoto(brand.name,family,imageVariant);
+    cars.push({id:carId,brand:brand.name,model:family,trim,year,body,engine,transmission,drive:drives[(bi+i)%3],price,imageVariant,image:localImage,localImage,mileage,description:`${family} ${trim} — предложение из коллекции MAJESTÉ. Комплектация, история автомобиля, фактический пробег и доступность уточняются у менеджера.`});
   }
 });
+const additionalModels={
+ "Aston Martin":["DBX707 AMR24","DBX S","DB12 Volante","DB11 AMR","V12 Vantage Roadster","Rapide S"],
+ "Audi":["A3","A4 allroad","A5 Cabriolet","A6 Avant","Q4 e-tron","Q6 e-tron","R8"],
+ "BMW":["M1","2 Series","4 Series","8 Series","X2","X4","XM"],
+ "Bentley":["Bentayga EWB","Bentayga Speed","Flying Spur Mulliner","Continental GT Speed","Continental GTC Speed","Bacalar"],
+ "Bugatti":["Veyron 16.4","Veyron Grand Sport Vitesse","Chiron Pur Sport","Chiron Super Sport 300+","Centodieci","La Voiture Noire"],
+ "Brabus":["700 Widestar","G 800 Adventure XLP","900 Superblack","Rocket 900","800 XLP","750 Bodo Buschmann Edition"],
+ "Cadillac":["CT4-V Blackwing","CT6","XT4","XT5","Escalade IQ","Optiq","Vistiq"],
+ "Chevrolet":["Blazer","Colorado ZR2","Equinox EV","Express","Malibu","Trailblazer","Trax","Nexia","Spark","Cobalt","Tracker","Equinox","Damas","Lacetti","Matiz","Onix","Labo","N400 Max","Captiva"],
+ "Dodge":["Charger Daytona","Dart","Journey","Grand Caravan","Magnum SRT8","Neon SRT-4","Viper ACR"],
+ "Ferrari":["12Cilindri","296 Speciale","488 Pista","458 Italia","Enzo Ferrari","LaFerrari Aperta"],
+ "Ford":["Escape","Expedition","Maverick","Edge","Focus RS","GT","Mustang Roush"],
+ "Genesis":["Electrified GV70","Electrified G80","GV80 Coupe","G70 Shooting Brake","GV60 Magma","G90 Long Wheelbase","GV70"],
+ "GMC":["Terrain","Savana","Sierra EV","Hummer EV SUV","Yukon XL","Acadia AT4","Canyon AT4X"],
+ "Honda":["HR-V","Passport TrailSport","Civic Si","Civic Hybrid","S2000","Ridgeline","Insight"],
+ "Hyundai":["Elantra N","Kona","Santa Cruz","Nexo","Venue","Ioniq 9","Grandeur"],
+ "Jeep":["Cherokee","Wagoneer S","Avenger","Commander","Renegade","Compass Trailhawk","Grand Cherokee 4xe"],
+ "McLaren":["P1","F1","675LT","600LT","MP4-12C","Speedtail"],
+ "Land Rover":["Defender 90","Range Rover SV","Discovery Sport","Freelander 2","Range Rover Evoque Convertible","Range Rover SV Coupe","LR4"],
+ "Lexus":["UX 300h","NX 450h+","IS 500","RC F","LC 500 Convertible","RZ 450e","TX 550h+"],
+ "Maserati":["Ghibli","Quattroporte Trofeo","GranTurismo Folgore","Grecale Folgore","MC20 Cielo","MC12"],
+ "Mercedes-Benz":["A-Class","CLA","C-Class","G-Class","EQS Sedan","EQE SUV","V-Class"],
+ "Nissan":["Ariya","Leaf","Juke","Rogue","Murano","Kicks","Frontier Pro-4X"],
+ "Porsche":["718 Boxster","718 Spyder RS","911 GT3 RS","911 Dakar","Macan","918 Spyder","Carrera GT"],
+ "RAM":["1500 Classic","1500 Rebel","2500 Laramie","3500 Chassis Cab","ProMaster City","Dakota","TRX Final Edition"],
+ "Rolls-Royce":["Silver Shadow","Silver Spirit","Corniche","Silver Seraph","Phantom Drophead Coupe","Boat Tail"],
+ "Tesla":["Model S Long Range","Model 3 Long Range","Model Y Long Range","Model X Long Range","Semi","Roadster 2.0"],
+ "Toyota":["Prius","RAV4","Highlander","Crown","GR86","4Runner","Sienna"],
+ "Volkswagen":["Atlas","Jetta","Passat","Arteon","ID.4","ID.7","Golf GTI"],
+ "Volvo":["XC40","EX40","ES90","C40 Recharge","S60","V60","V40"],
+ "Zeekr":["007 Sedan","009 Grand","009 Glory","Mix","7X","X"]
+};
+brandInfo.forEach((brand,bi)=>{
+ const models=additionalModels[brand.name];
+ if(!models)return;
+ const firstModelIndex=brand.models.length;
+ brand.models.push(...models);
+ models.forEach((family,i)=>{
+  const modelIndex=firstModelIndex+i;
+  const trim=variants[(i+3)%variants.length];
+  const body=getBodyType(family);
+  const engine=engines[(bi+modelIndex)%engines.length];
+  const year=2021+(i%5);
+  const price=Math.round((basePrice[brand.name]*(0.86+(i%8)*0.07)+((i*bi)%11)*1350)/500)*500;
+  const carId=id++;
+  const imageKey=`${brand.name}:${family}`,imageVariant=imageVariants.get(imageKey)||0;
+  imageVariants.set(imageKey,imageVariant+1);
+  const mileage=Math.max(0,(modelIndex*bi*1700+modelIndex*920)%85000);
+  const transmission=engine==="Электро"||engine==="Гибрид"||i%4!==0?"Автомат":"Механика";
+  const localImage=getLocalCarPhoto(brand.name,family,imageVariant);
+  cars.push({id:carId,brand:brand.name,model:family,trim,year,body,engine,transmission,drive:drives[(bi+modelIndex)%3],price,imageVariant,image:localImage,localImage,mileage,description:`${family} ${trim} — демонстрационная позиция MAJESTÉ. Комплектация, история автомобиля, фактический пробег и наличие требуют подтверждения менеджером.`});
+ });
+});
+const brandOfferCounts=new Map(brandInfo.map(brand=>[brand.name,cars.filter(car=>car.brand===brand.name).length]));
 const fmt=n=>"$"+n.toLocaleString("en-US");
 let favorites=new Set(), filtered=[], shown=18, activeBrand="", activeBody="", favoritesMode=false, activeCar=null;
 const $=id=>document.getElementById(id);
@@ -166,7 +259,7 @@ function renderCars(){
 function resetAll(){["search","minPrice","maxPrice","minMileage","maxMileage"].forEach(k=>$(k).value="");["brandFilter","bodyFilter","engineFilter","transmissionFilter","yearFilter","driveFilter"].forEach(k=>$(k).value="");$("sort").value="popular";activeBrand="";activeBody="";favoritesMode=false;document.querySelectorAll(".type-pill").forEach(x=>x.classList.toggle("active",!x.dataset.body));document.querySelectorAll(".brand-tile").forEach(x=>x.classList.remove("selected"));filterCars()}
 function showBrand(name){activeBrand=name;brandSelect.value="";favoritesMode=false;document.querySelectorAll(".brand-tile").forEach(x=>x.classList.toggle("selected",x.dataset.brand===name));filterCars();$("catalog").scrollIntoView({behavior:"smooth"})}
 function renderBrands(query=""){
- $("brandGrid").innerHTML=brandInfo.filter(b=>b.name.toLowerCase().includes(query.toLowerCase())).map((b)=>`<div class="brand-cell"><button class="brand-tile" data-brand="${b.name}" aria-label="${b.name}"><span class="brand-logo">${b.logo}</span><strong>${b.name}</strong><small>${t("brands.offers")}</small></button></div>`).join("");
+ $("brandGrid").innerHTML=brandInfo.filter(b=>b.name.toLowerCase().includes(query.toLowerCase())).map((b)=>`<div class="brand-cell"><button class="brand-tile" data-brand="${b.name}" aria-label="${b.name}"><span class="brand-logo">${b.logo}</span><strong>${b.name}</strong><small>${brandOfferCounts.get(b.name)} ${t("brands.offers")}</small></button></div>`).join("");
 }
 function applyLanguage(){
  document.documentElement.lang=language;
@@ -228,9 +321,9 @@ function openDetail(car,preserveColors=false){
  const detailId=car.id;
  activeCar=car;
  if(!preserveColors){selectedPaintIndex=0;selectedInteriorIndex=0}
- $("detailImage").style.backgroundImage=car.image?`url("${car.image}")`:"";
+ $("detailImage").style.backgroundImage=(car.localImage||car.image)?`url("${car.localImage||car.image}")`:"";
  $("detailImage").style.removeProperty("filter");
- findCarPhoto(`${car.brand} ${car.model} car`,car.imageVariant).then(photo=>photo||findCarPhoto(`${car.brand} car`,car.imageVariant)).then(photo=>{if(photo&&$("modal").dataset.carId===String(detailId)){$("detailImage").style.backgroundImage=`url("${photo.url}")`;car.image=photo.url}});
+ if(!car.localImage)findCarPhoto(`${car.brand} ${car.model} car`,car.imageVariant).then(photo=>photo||findCarPhoto(`${car.brand} car`,car.imageVariant)).then(photo=>{if(photo&&$("modal").dataset.carId===String(detailId)){$("detailImage").style.backgroundImage=`url("${photo.url}")`;car.image=photo.url}});
  $("detailBrand").textContent=car.brand.toUpperCase()+" · MAJESTÉ COLLECTION";
  $("detailName").textContent=car.model+" "+car.trim;
  $("detailPrice").textContent=fmt(car.price);
