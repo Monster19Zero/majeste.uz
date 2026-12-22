@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171817">
+  <meta name="description" content="Сервисный центр MAJESTÉ: диагностика, техническое обслуживание и ремонт автомобилей.">
+  <title>Сервисный центр — MAJESTÉ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="service.css">
+</head>
+<body>
+  <div class="topline"><span>MAJESTÉ AUTOMOTIVE</span><span>EXCEPTIONAL CARS · EXCEPTIONAL SERVICE</span><span>SERVICE CENTER</span></div>
+  <header class="header">
+    <a class="brandmark" href="index.html"><span class="brand-symbol">M</span><span class="brand-name">MAJESTÉ<small>AUTOMOTIVE HOUSE</small></span></a>
+    <nav class="mainnav" id="mainNav">
+      <a href="index.html#catalog"><span class="nav-ru">Автомобили</span><span class="nav-en">Cars</span></a>
+      <a href="index.html#brands"><span class="nav-ru">Бренды</span><span class="nav-en">Brands</span></a>
+      <a href="index.html#concierge"><span class="nav-ru">Подбор</span><span class="nav-en">Selection</span></a>
+      <a href="service.html" aria-current="page"><span class="nav-ru">Сервис</span><span class="nav-en">Service</span></a>
+      <a href="#parts"><span class="nav-ru">Запчасти</span><span class="nav-en">Parts</span></a>
+      <a href="index.html#contacts"><span class="nav-ru">Контакты</span><span class="nav-en">Contacts</span></a>
+    </nav>
+    <div class="headright">
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Переключить язык">EN</button>
+      <a class="head-cta" href="#serviceRequest"><span class="nav-ru">Записаться</span><span class="nav-en">Request service</span> <span>↗</span></a>
+      <button class="hamb" id="hamb" type="button" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="service-hero">
+      <div class="service-hero-copy">
+        <div class="eyebrow" data-ru="МАСТЕРСКАЯ MAJESTÉ" data-en="MAJESTÉ WORKSHOP">МАСТЕРСКАЯ MAJESTÉ</div>
+        <h1 data-ru-html="Точная забота.<br><em>Уверенность на дороге.</em>" data-en-html="Precision care.<br><em>Confidence on every road.</em>">Точная забота.<br><em>Уверенность на дороге.</em></h1>
+        <p data-ru="Диагностика, плановое обслуживание и ремонт — с понятным согласованием каждого этапа." data-en="Diagnostics, scheduled maintenance and repairs, with every step clearly explained and approved.">Диагностика, плановое обслуживание и ремонт — с понятным согласованием каждого этапа.</p>
+        <a class="button gold" href="#serviceRequest"><span data-ru="Оставить заявку" data-en="Request an appointment">Оставить заявку</span><b>↗</b></a>
+        <span class="service-hero-note" data-ru="Фотография сервисной зоны — иллюстрация." data-en="Workshop image is illustrative.">Фотография сервисной зоны — иллюстрация.</span>
+      </div>
+      <figure class="service-hero-image">
+        <img src="assets/service-center.png" alt="Сервисная зона с автомобилями на подъёмниках" data-ru-alt="Сервисная зона с автомобилями на подъёмниках" data-en-alt="Automotive workshop with cars on service lifts">
+        <figcaption data-ru="Диагностика · обслуживание · ремонт" data-en="Diagnostics · maintenance · repairs">Диагностика · обслуживание · ремонт</figcaption>
+      </figure>
+    </section>
+    <section class="service-offerings" aria-labelledby="serviceOfferingsTitle">
+      <div class="service-section-heading">
+        <div class="eyebrow" data-ru="ПОДДЕРЖКА НА КАЖДОМ ЭТАПЕ" data-en="SUPPORT AT EVERY STEP">ПОДДЕРЖКА НА КАЖДОМ ЭТАПЕ</div>
+        <h2 id="serviceOfferingsTitle" data-ru-html="Комплексный уход<br><em>за автомобилем.</em>" data-en-html="Complete care<br><em>for your vehicle.</em>">Комплексный уход<br><em>за автомобилем.</em></h2>
+        <p data-ru="Выберите услугу — команда уточнит детали, расскажет о следующих шагах и согласует работы до начала ремонта." data-en="Choose a service. Our team will clarify the details, explain next steps and confirm any work before it begins.">Выберите услугу — команда уточнит детали, расскажет о следующих шагах и согласует работы до начала ремонта.</p>
+      </div>
+      <div class="service-card-grid">
+        <article class="service-card"><span>01</span><h3 data-ru="Диагностика" data-en="Diagnostics">Диагностика</h3><p data-ru="Проверка электронных систем, ошибок и основных узлов автомобиля." data-en="Checks of electronic systems, fault codes and key vehicle components.">Проверка электронных систем, ошибок и основных узлов автомобиля.</p></article>
+        <article class="service-card"><span>02</span><h3 data-ru="Техобслуживание" data-en="Maintenance">Техобслуживание</h3><p data-ru="Плановые работы и расходные материалы по согласованному перечню." data-en="Scheduled servicing and consumables based on an agreed checklist.">Плановые работы и расходные материалы по согласованному перечню.</p></article>
+        <article class="service-card"><span>03</span><h3 data-ru="Ремонт двигателя" data-en="Engine repair">Ремонт двигателя</h3><p data-ru="Первичная оценка неисправности и согласование объёма ремонта." data-en="Initial fault assessment and confirmation of the repair scope.">Первичная оценка неисправности и согласование объёма ремонта.</p></article>
+        <article class="service-card"><span>04</span><h3 data-ru="Тормоза и подвеска" data-en="Brakes and suspension">Тормоза и подвеска</h3><p data-ru="Осмотр, диагностика и ремонт элементов ходовой части." data-en="Inspection, diagnostics and repair of braking and suspension components.">Осмотр, диагностика и ремонт элементов ходовой части.</p></article>
+        <article class="service-card"><span>05</span><h3 data-ru="Шины и колёса" data-en="Tyres and wheels">Шины и колёса</h3><p data-ru="Проверка состояния шин, балансировка и рекомендации по замене." data-en="Tyre condition checks, balancing and replacement recommendations.">Проверка состояния шин, балансировка и рекомендации по замене.</p></article>
+        <article class="service-card"><span>06</span><h3 data-ru="Осмотр перед покупкой" data-en="Pre-purchase inspection">Осмотр перед покупкой</h3><p data-ru="Проверка состояния автомобиля и список замечаний для принятия решения." data-en="A vehicle condition review with findings to help inform your decision.">Проверка состояния автомобиля и список замечаний для принятия решения.</p></article>
+      </div>
+    </section>
+    <section class="parts-section" id="parts" aria-labelledby="partsTitle">
+      <div class="parts-heading">
+        <div class="eyebrow" data-ru="ДЕТАЛИ И КОМПЛЕКТУЮЩИЕ" data-en="PARTS AND COMPONENTS">ДЕТАЛИ И КОМПЛЕКТУЮЩИЕ</div>
+        <h2 id="partsTitle" data-ru-html="Подберите деталь<br><em>для своего автомобиля.</em>" data-en-html="Find the right part<br><em>for your vehicle.</em>">Подберите деталь<br><em>для своего автомобиля.</em></h2>
+        <p data-ru="Выберите марку и модель, чтобы посмотреть примеры расходников, тормозных деталей, шин и колёс." data-en="Choose a make and model to browse sample service items, brake parts, tyres and wheels.">Выберите марку и модель, чтобы посмотреть примеры расходников, тормозных деталей, шин и колёс.</p>
+      </div>
+      <div class="parts-filters">
+        <label><span data-ru="Марка" data-en="Make">Марка</span><select id="partsBrand"><option value="all" data-ru="Все марки" data-en="All makes">Все марки</option></select></label>
+        <label><span data-ru="Модель" data-en="Model">Модель</span><select id="partsModel" disabled><option value="all" data-ru="Сначала выберите марку" data-en="Choose a make first">Сначала выберите марку</option></select></label>
+        <label><span data-ru="Категория" data-en="Category">Категория</span><select id="partsCategory"><option value="all" data-ru="Все категории" data-en="All categories">Все категории</option><option value="maintenance" data-ru="ТО и фильтры" data-en="Maintenance and filters">ТО и фильтры</option><option value="brakes" data-ru="Тормоза" data-en="Brakes">Тормоза</option><option value="tires" data-ru="Шины" data-en="Tyres">Шины</option><option value="wheels" data-ru="Колёса и диски" data-en="Wheels and rims">Колёса и диски</option><option value="battery" data-ru="Аккумуляторы" data-en="Batteries">Аккумуляторы</option></select></label>
+        <label><span data-ru="Поиск детали" data-en="Search parts">Поиск детали</span><input id="partsSearch" type="search" placeholder="Например, тормозные колодки" data-ru-placeholder="Например, тормозные колодки" data-en-placeholder="For example, brake pads"></label>
+      </div>
+      <p class="parts-notice" data-ru="Цены ниже — демонстрационные ориентиры в USD, а не подтверждённое наличие или публичная оферта. Перед заказом менеджер проверит VIN, совместимость и актуальную стоимость." data-en="Prices below are illustrative USD estimates, not confirmed stock or an offer for sale. A specialist must verify the VIN, fitment and current price before ordering.">Цены ниже — демонстрационные ориентиры в USD, а не подтверждённое наличие или публичная оферта. Перед заказом менеджер проверит VIN, совместимость и актуальную стоимость.</p>
+      <p class="parts-count" id="partsCount" aria-live="polite"></p>
+      <div class="parts-grid" id="partsGrid"></div>
+      <p class="parts-empty" id="partsEmpty" hidden><span data-ru="Подходящие позиции не найдены. Измените марку, модель или категорию." data-en="No matching parts found. Change the make, model or category.">Подходящие позиции не найдены. Измените марку, модель или категорию.</span></p>
+    </section>
+    <section class="service-process" aria-labelledby="serviceProcessTitle">
+      <div class="eyebrow" data-ru="ПРОЗРАЧНО И ПО ПОРЯДКУ" data-en="CLEAR, STEP BY STEP">ПРОЗРАЧНО И ПО ПОРЯДКУ</div>
+      <h2 id="serviceProcessTitle" data-ru-html="От запроса<br><em>до готового автомобиля.</em>" data-en-html="From request<br><em>to road-ready.</em>">От запроса<br><em>до готового автомобиля.</em></h2>
+      <ol>
+        <li><strong>01</strong><span data-ru="Вы оставляете заявку и описываете задачу." data-en="Send a request and describe what you need.">Вы оставляете заявку и описываете задачу.</span></li>
+        <li><strong>02</strong><span data-ru="Специалист связывается с вами для уточнения деталей." data-en="A specialist contacts you to clarify the details.">Специалист связывается с вами для уточнения деталей.</span></li>
+        <li><strong>03</strong><span data-ru="Работы и стоимость согласуются до начала ремонта." data-en="Work and costs are agreed before repairs begin.">Работы и стоимость согласуются до начала ремонта.</span></li>
+      </ol>
+    </section>
+    <section class="service-request-section" id="serviceRequest" aria-labelledby="serviceRequestTitle">
+      <div>
+        <div class="eyebrow" data-ru="НАЧНЁМ С КОНСУЛЬТАЦИИ" data-en="LET'S START WITH A CONSULTATION">НАЧНЁМ С КОНСУЛЬТАЦИИ</div>
+        <h2 id="serviceRequestTitle" data-ru-html="Расскажите,<br><em>что нужно автомобилю.</em>" data-en-html="Tell us<br><em>what your car needs.</em>">Расскажите,<br><em>что нужно автомобилю.</em></h2>
+        <p data-ru="Это предварительный запрос, а не подтверждённая запись. После отправки откроется почтовое приложение." data-en="This is a request, not a confirmed appointment. Your email app will open to send it.">Это предварительный запрос, а не подтверждённая запись. После отправки откроется почтовое приложение.</p>
+      </div>
+      <form class="service-request-form" id="serviceRequestForm">
+        <label><span data-ru="Ваше имя" data-en="Your name">Ваше имя</span><input name="name" required autocomplete="name" placeholder="Имя и фамилия" data-ru-placeholder="Имя и фамилия" data-en-placeholder="First and last name"></label>
+        <label><span data-ru="Телефон или мессенджер" data-en="Phone or messenger">Телефон или мессенджер</span><input name="contact" required autocomplete="tel" placeholder="+998 или @username" data-ru-placeholder="+998 или @username" data-en-placeholder="+998 or @username"></label>
+        <label><span data-ru="Автомобиль" data-en="Vehicle">Автомобиль</span><input name="vehicle" placeholder="Марка и модель" data-ru-placeholder="Марка и модель" data-en-placeholder="Make and model"></label>
+        <label><span data-ru="Нужная услуга" data-en="Service needed">Нужная услуга</span><select name="service" required><option value="" data-ru="Выберите услугу" data-en="Choose a service">Выберите услугу</option><option value="diagnostics" data-ru="Диагностика" data-en="Diagnostics">Диагностика</option><option value="maintenance" data-ru="Техобслуживание" data-en="Maintenance">Техобслуживание</option><option value="repair" data-ru="Ремонт" data-en="Repair">Ремонт</option><option value="inspection" data-ru="Осмотр перед покупкой" data-en="Pre-purchase inspection">Осмотр перед покупкой</option><option value="parts" data-ru="Подбор запчасти" data-en="Parts request">Подбор запчасти</option><option value="other" data-ru="Другое" data-en="Other">Другое</option></select></label>
+        <label class="service-message"><span data-ru="Опишите задачу" data-en="Describe the issue">Опишите задачу</span><textarea name="details" rows="4" placeholder="Что нужно проверить или отремонтировать?" data-ru-placeholder="Что нужно проверить или отремонтировать?" data-en-placeholder="What should we inspect or repair?"></textarea></label>
+        <button class="button gold" type="submit"><span data-ru="Отправить запрос" data-en="Send request">Отправить запрос</span><b>↗</b></button>
+      </form>
+    </section>
+  </main>
+  <footer class="service-footer"><a class="brandmark footer-mark" href="index.html"><span class="brand-symbol">M</span><span class="brand-name">MAJESTÉ<small>AUTOMOTIVE HOUSE</small></span></a><a href="index.html"><span class="nav-ru">Вернуться на главную</span><span class="nav-en">Back to home</span></a><span>© 2026 MAJESTÉ AUTOMOTIVE</span></footer>
+  <script src="service.js"></script>
+</body>
+</html>
